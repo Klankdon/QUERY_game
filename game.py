@@ -1664,7 +1664,7 @@ if __name__ == "__main__":
     main()
 
 
-// --- NEXT BLOCK ---
+# --- NEXT BLOCK ---
 
 [SCHEMA LOSS] hostile_mobs has been unmade.
     columns needed: id, name, hp, armor_class, ...
