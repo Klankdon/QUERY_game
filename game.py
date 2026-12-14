@@ -1662,10 +1662,3 @@ def main(argv=None):
 
 if __name__ == "__main__":
     main()
-
-
-# --- NEXT BLOCK ---
-
-[SCHEMA LOSS] hostile_mobs has been unmade.
-    columns needed: id, name, hp, armor_class, ...
-    type RECOVER hostile_mobs for a starting DDL pattern.
